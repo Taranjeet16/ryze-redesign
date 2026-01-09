@@ -8,7 +8,7 @@ This project focuses on improving visual clarity, user experience, and overall p
 ## 🔗 Live Demo
 
 - **Live Website:** (Add your deployed URL here)
-- **GitHub Repository:** (Add your repo link here)
+- **GitHub Repository:** https://github.com/Taranjeet16/ryze-redesign.git
 
 ---
 
